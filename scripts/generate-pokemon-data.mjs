@@ -1,0 +1,158 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import {
+  buildKidFact,
+  buildStrongFact,
+  formatPokemonName,
+  generationLabel,
+  getFormCategory,
+  selectEnglishFlavor,
+  shouldIncludeVariety,
+} from './pokemon-data-utils.mjs';
+
+const API_BASE = 'https://pokeapi.co/api/v2';
+const OUTPUT_FILE = path.join(process.cwd(), 'src', 'data', 'pokemon-data.js');
+
+async function fetchJson(url, attempts = 3) {
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try {
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error(`${response.status} ${response.statusText}`);
+      }
+      return await response.json();
+    } catch (error) {
+      lastError = error;
+      if (attempt < attempts) {
+        await new Promise((resolve) => setTimeout(resolve, 250 * attempt));
+      }
+    }
+  }
+  throw new Error(`Failed to fetch ${url}: ${lastError.message}`);
+}
+
+async function mapWithConcurrency(items, limit, mapper) {
+  const results = new Array(items.length);
+  let index = 0;
+
+  async function worker() {
+    while (index < items.length) {
+      const currentIndex = index;
+      index += 1;
+      results[currentIndex] = await mapper(items[currentIndex], currentIndex);
+    }
+  }
+
+  const workers = Array.from({ length: Math.min(limit, items.length) }, worker);
+  await Promise.all(workers);
+  return results;
+}
+
+function spriteFromPokemon(pokemon) {
+  const official = pokemon.sprites?.other?.['official-artwork'] ?? {};
+  const home = pokemon.sprites?.other?.home ?? {};
+  return {
+    artwork: official.front_default ?? home.front_default ?? pokemon.sprites?.front_default ?? '',
+    shinyArtwork: official.front_shiny ?? home.front_shiny ?? pokemon.sprites?.front_shiny ?? '',
+    sprite: home.front_default ?? official.front_default ?? pokemon.sprites?.front_default ?? '',
+  };
+}
+
+function speciesCategory(species) {
+  return species.is_mythical ? 'Mythical' : 'Legendary';
+}
+
+function entrySortKey(entry) {
+  const formRank = entry.isDefault ? 0 : 1;
+  return `${String(entry.speciesId).padStart(4, '0')}-${formRank}-${String(entry.id).padStart(5, '0')}`;
+}
+
+function buildEntry({ species, pokemon, variety, flavorText }) {
+  const formCategory = variety.is_default ? null : getFormCategory(pokemon.name);
+  const images = spriteFromPokemon(pokemon);
+  const types = pokemon.types.map((slot) => slot.type.name);
+  const baseEntry = {
+    id: pokemon.id,
+    speciesId: species.id,
+    slug: pokemon.name,
+    name: formatPokemonName(pokemon.name),
+    category: speciesCategory(species),
+    generation: generationLabel(species.generation?.name),
+    types,
+    formCategory,
+    isDefault: variety.is_default,
+    sprite: images.sprite,
+    artwork: images.artwork,
+    shinyArtwork: images.shinyArtwork,
+    height: pokemon.height,
+    weight: pokemon.weight,
+    flavorText,
+    relatedSlugs: [],
+  };
+
+  return {
+    ...baseEntry,
+    kidFact: buildKidFact(baseEntry),
+    strongFact: buildStrongFact(baseEntry),
+    sortKey: entrySortKey(baseEntry),
+  };
+}
+
+const speciesList = await fetchJson(`${API_BASE}/pokemon-species?limit=2000`);
+console.log(`Fetched species index with ${speciesList.results.length} species.`);
+
+const allSpecies = await mapWithConcurrency(speciesList.results, 16, async (item) => fetchJson(item.url));
+const selectedSpecies = allSpecies
+  .filter((species) => species.is_legendary || species.is_mythical)
+  .sort((a, b) => a.id - b.id);
+
+console.log(`Selected ${selectedSpecies.length} Legendary/Mythical species.`);
+
+const selectedVarieties = selectedSpecies.flatMap((species) => {
+  const flavorText = selectEnglishFlavor(species.flavor_text_entries);
+  return species.varieties
+    .filter((variety) =>
+      shouldIncludeVariety({
+        name: variety.pokemon.name,
+        isDefault: variety.is_default,
+      }),
+    )
+    .map((variety) => ({
+      flavorText,
+      species,
+      variety,
+    }));
+});
+
+console.log(`Selected ${selectedVarieties.length} cards including major forms.`);
+
+const entries = await mapWithConcurrency(selectedVarieties, 12, async (item) => {
+  const pokemon = await fetchJson(item.variety.pokemon.url);
+  return buildEntry({ ...item, pokemon });
+});
+
+const relatedBySpecies = new Map();
+for (const entry of entries) {
+  const group = relatedBySpecies.get(entry.speciesId) ?? [];
+  group.push(entry);
+  relatedBySpecies.set(entry.speciesId, group);
+}
+
+const finalEntries = entries
+  .map((entry) => ({
+    ...entry,
+    relatedSlugs: (relatedBySpecies.get(entry.speciesId) ?? [])
+      .filter((related) => related.slug !== entry.slug)
+      .map((related) => related.slug),
+  }))
+  .sort((a, b) => a.sortKey.localeCompare(b.sortKey))
+  .map(({ sortKey, flavorText, ...entry }) => entry);
+
+await mkdir(path.dirname(OUTPUT_FILE), { recursive: true });
+await writeFile(
+  OUTPUT_FILE,
+  `// Generated by scripts/generate-pokemon-data.mjs. Do not edit by hand.\nexport const pokemonEntries = ${JSON.stringify(finalEntries, null, 2)};\n`,
+);
+
+console.log(`Wrote ${finalEntries.length} Pokemon cards to ${OUTPUT_FILE}`);

@@ -1,0 +1,14 @@
+{
+  "name": "rios-strong-pokemon-encyclopedia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync:type-icons": "node scripts/sync-type-icons.mjs",
+    "generate:data": "node scripts/generate-pokemon-data.mjs",
+    "prepare:static": "node scripts/sync-type-icons.mjs && node scripts/generate-pokemon-data.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node scripts/serve.mjs dist 4173"
+  }
+}
