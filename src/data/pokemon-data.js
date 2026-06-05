@@ -19,8 +19,8 @@ export const pokemonEntries = [
     "height": 17,
     "weight": 554,
     "relatedSlugs": [],
-    "kidFact": "This Pokémon can control ice at will.",
-    "strongFact": "Its Ice and Flying power makes it a strong pick."
+    "kidFact": "Articuno can control ice at will.",
+    "strongFact": "Articuno blends Ice and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 145,
@@ -41,8 +41,8 @@ export const pokemonEntries = [
     "height": 16,
     "weight": 526,
     "relatedSlugs": [],
-    "kidFact": "Zapdos is a legendary bird Pokémon.",
-    "strongFact": "Its Electric and Flying power makes it a strong pick."
+    "kidFact": "Zapdos is a legendary bird Pokemon.",
+    "strongFact": "Zapdos blends Electric and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 146,
@@ -63,8 +63,8 @@ export const pokemonEntries = [
     "height": 20,
     "weight": 600,
     "relatedSlugs": [],
-    "kidFact": "There are stories of this Pokémon using its radiant, flame-cloaked wings to light up paths for those lost in the mountains.",
-    "strongFact": "Its Fire and Flying power makes it a strong pick."
+    "kidFact": "There are stories of Moltres using its radiant, flame-cloaked wings to light up paths for those lost in the mountains.",
+    "strongFact": "Moltres blends Fire and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 150,
@@ -87,8 +87,8 @@ export const pokemonEntries = [
       "mewtwo-mega-x",
       "mewtwo-mega-y"
     ],
-    "kidFact": "Its DNA is almost the same as Mew’s.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "kidFact": "Mewtwo is a powerful Pokemon made from Mew DNA.",
+    "strongFact": "Mewtwo uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 10043,
@@ -112,8 +112,8 @@ export const pokemonEntries = [
       "mewtwo",
       "mewtwo-mega-y"
     ],
-    "kidFact": "Mega Mewtwo X is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Mewtwo X is a Mega Evolution built for close-up battles.",
+    "strongFact": "It mixes Psychic focus with Fighting strength, so it can strike with mind power and muscle."
   },
   {
     "id": 10044,
@@ -136,8 +136,8 @@ export const pokemonEntries = [
       "mewtwo",
       "mewtwo-mega-x"
     ],
-    "kidFact": "Mega Mewtwo Y is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Mewtwo Y is a Mega Evolution that pushes its mind power even higher.",
+    "strongFact": "It leans into pure Psychic power, making its mind attacks feel even sharper."
   },
   {
     "id": 151,
@@ -157,8 +157,8 @@ export const pokemonEntries = [
     "height": 4,
     "weight": 40,
     "relatedSlugs": [],
-    "kidFact": "When viewed through a microscope, this Pokémon’s short, fine, delicate hair can be seen.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "kidFact": "Mew is playful, rare, and said to know many moves.",
+    "strongFact": "Mew uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 243,
@@ -179,7 +179,7 @@ export const pokemonEntries = [
     "weight": 1780,
     "relatedSlugs": [],
     "kidFact": "Raikou embodies the speed of lightning.",
-    "strongFact": "Its Electric power makes it a strong pick."
+    "strongFact": "Raikou uses Electric power to move fast and attack with bright bursts of energy."
   },
   {
     "id": 244,
@@ -200,7 +200,7 @@ export const pokemonEntries = [
     "weight": 1980,
     "relatedSlugs": [],
     "kidFact": "Entei embodies the passion of magma.",
-    "strongFact": "Its Fire power makes it a strong pick."
+    "strongFact": "Entei uses Fire power to burn bright, hit hard, and keep pressure on foes."
   },
   {
     "id": 245,
@@ -221,7 +221,7 @@ export const pokemonEntries = [
     "weight": 1870,
     "relatedSlugs": [],
     "kidFact": "Suicune embodies the compassion of a pure spring of water.",
-    "strongFact": "Its Water power makes it a strong pick."
+    "strongFact": "Suicune uses Water power to flow around danger and strike back hard."
   },
   {
     "id": 249,
@@ -243,7 +243,7 @@ export const pokemonEntries = [
     "weight": 2160,
     "relatedSlugs": [],
     "kidFact": "Lugia’s wings pack devastating power—a light fluttering of its wings can blow apart regular houses.",
-    "strongFact": "Its Psychic and Flying power makes it a strong pick."
+    "strongFact": "Lugia blends Psychic and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 250,
@@ -265,7 +265,7 @@ export const pokemonEntries = [
     "weight": 1990,
     "relatedSlugs": [],
     "kidFact": "Ho-Oh’s feathers glow in seven colors depending on the angle at which they are struck by light.",
-    "strongFact": "Its Fire and Flying power makes it a strong pick."
+    "strongFact": "Ho-Oh blends Fire and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 251,
@@ -286,8 +286,8 @@ export const pokemonEntries = [
     "height": 6,
     "weight": 50,
     "relatedSlugs": [],
-    "kidFact": "This Pokémon traveled through time to come from the future.",
-    "strongFact": "Its Psychic and Grass power makes it a strong pick."
+    "kidFact": "Celebi traveled through time to come from the future.",
+    "strongFact": "Celebi blends Psychic and Grass power, giving it more than one way to win a battle."
   },
   {
     "id": 377,
@@ -307,8 +307,8 @@ export const pokemonEntries = [
     "height": 17,
     "weight": 2300,
     "relatedSlugs": [],
-    "kidFact": "Cutting-edge technology was used to study the internals of this Pokémon’s rock body, but nothing was found—not even a brain or a heart.",
-    "strongFact": "Its Rock power makes it a strong pick."
+    "kidFact": "Regirock is a rare Legendary Pokemon with Rock power.",
+    "strongFact": "Regirock uses Rock power to stand firm and hit with heavy force."
   },
   {
     "id": 378,
@@ -328,8 +328,8 @@ export const pokemonEntries = [
     "height": 18,
     "weight": 1750,
     "relatedSlugs": [],
-    "kidFact": "This Pokémon’s body is made of solid ice.",
-    "strongFact": "Its Ice power makes it a strong pick."
+    "kidFact": "Regice’s body is made of solid ice.",
+    "strongFact": "Regice uses Ice power to slow opponents down and strike with freezing power."
   },
   {
     "id": 379,
@@ -349,8 +349,8 @@ export const pokemonEntries = [
     "height": 19,
     "weight": 2050,
     "relatedSlugs": [],
-    "kidFact": "It’s rumored that this Pokémon was born deep underground in the planet’s mantle and that it emerged onto the surface 10,000 years ago.",
-    "strongFact": "Its Steel power makes it a strong pick."
+    "kidFact": "Registeel is a rare Legendary Pokemon with Steel power.",
+    "strongFact": "Registeel uses Steel power to take big hits and answer with metal power."
   },
   {
     "id": 380,
@@ -374,7 +374,7 @@ export const pokemonEntries = [
       "latias-mega"
     ],
     "kidFact": "Latias is highly intelligent and capable of understanding human speech.",
-    "strongFact": "Its Dragon and Psychic power makes it a strong pick."
+    "strongFact": "Latias blends Dragon and Psychic power, giving it more than one way to win a battle."
   },
   {
     "id": 10062,
@@ -397,8 +397,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "latias"
     ],
-    "kidFact": "Mega Latias is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Latias is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Latias powers up fast and makes the fight feel more intense."
   },
   {
     "id": 381,
@@ -422,7 +422,7 @@ export const pokemonEntries = [
       "latios-mega"
     ],
     "kidFact": "Latios will only open its heart to a Trainer with a compassionate spirit.",
-    "strongFact": "Its Dragon and Psychic power makes it a strong pick."
+    "strongFact": "Latios blends Dragon and Psychic power, giving it more than one way to win a battle."
   },
   {
     "id": 10063,
@@ -445,8 +445,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "latios"
     ],
-    "kidFact": "Mega Latios is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Latios is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Latios powers up fast and makes the fight feel more intense."
   },
   {
     "id": 382,
@@ -468,8 +468,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "kyogre-primal"
     ],
-    "kidFact": "Kyogre is said to be the personification of the sea itself.",
-    "strongFact": "Its Water power makes it a strong pick."
+    "kidFact": "Kyogre is a legendary Pokemon said to rule the sea.",
+    "strongFact": "Kyogre uses Water power to flow around danger and strike back hard."
   },
   {
     "id": 10077,
@@ -491,8 +491,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "kyogre"
     ],
-    "kidFact": "Primal Kyogre is a special Primal form with extra strong power.",
-    "strongFact": "Primal power makes this form feel even stronger."
+    "kidFact": "Primal Kyogre wakes up ancient ocean power.",
+    "strongFact": "It turns rain and Water power into a huge ocean-force attack."
   },
   {
     "id": 383,
@@ -514,8 +514,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "groudon-primal"
     ],
-    "kidFact": "Through Primal Reversion and with nature’s full power, it will take back its true form.",
-    "strongFact": "Its Ground power makes it a strong pick."
+    "kidFact": "Groudon is a legendary Pokemon said to shape the land.",
+    "strongFact": "Groudon uses Ground power to shake the field and stand strong."
   },
   {
     "id": 10078,
@@ -538,8 +538,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "groudon"
     ],
-    "kidFact": "Primal Groudon is a special Primal form with extra strong power.",
-    "strongFact": "Primal power makes this form feel even stronger."
+    "kidFact": "Primal Groudon wakes up ancient land power.",
+    "strongFact": "It brings sun and Ground power together like a walking volcano."
   },
   {
     "id": 384,
@@ -562,8 +562,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "rayquaza-mega"
     ],
-    "kidFact": "It flies forever through the ozone layer, consuming meteoroids for sustenance.",
-    "strongFact": "Its Dragon and Flying power makes it a strong pick."
+    "kidFact": "Rayquaza flies high above the clouds and watches the sky.",
+    "strongFact": "Rayquaza blends Dragon and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 10079,
@@ -586,8 +586,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "rayquaza"
     ],
-    "kidFact": "Mega Rayquaza is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Rayquaza powers up after racing through the sky.",
+    "strongFact": "It combines Dragon power and sky speed into one of the strongest forms."
   },
   {
     "id": 385,
@@ -608,8 +608,8 @@ export const pokemonEntries = [
     "height": 3,
     "weight": 11,
     "relatedSlugs": [],
-    "kidFact": "It’s believed that when this Pokémon wakes from its 1,000-year slumber, it will grant any wishes written on the notes attached to its head.",
-    "strongFact": "Its Steel and Psychic power makes it a strong pick."
+    "kidFact": "Jirachi is a rare Mythical Pokemon with Steel and Psychic power.",
+    "strongFact": "Jirachi blends Steel and Psychic power, giving it more than one way to win a battle."
   },
   {
     "id": 386,
@@ -634,7 +634,7 @@ export const pokemonEntries = [
       "deoxys-speed"
     ],
     "kidFact": "Deoxys emerged from a virus that came from space.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "strongFact": "Deoxys Normal uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 10001,
@@ -658,8 +658,8 @@ export const pokemonEntries = [
       "deoxys-defense",
       "deoxys-speed"
     ],
-    "kidFact": "Deoxys Attack is a special Battle form with extra strong power.",
-    "strongFact": "Battle power makes this form feel even stronger."
+    "kidFact": "Deoxys Attack changes shape to focus on a different battle skill.",
+    "strongFact": "Deoxys Attack is tuned for one job, so its battle style feels sharper."
   },
   {
     "id": 10002,
@@ -683,8 +683,8 @@ export const pokemonEntries = [
       "deoxys-attack",
       "deoxys-speed"
     ],
-    "kidFact": "Deoxys Defense is a special Battle form with extra strong power.",
-    "strongFact": "Battle power makes this form feel even stronger."
+    "kidFact": "Deoxys Defense changes shape to focus on a different battle skill.",
+    "strongFact": "Deoxys Defense is tuned for one job, so its battle style feels sharper."
   },
   {
     "id": 10003,
@@ -708,8 +708,8 @@ export const pokemonEntries = [
       "deoxys-attack",
       "deoxys-defense"
     ],
-    "kidFact": "Deoxys Speed is a special Battle form with extra strong power.",
-    "strongFact": "Battle power makes this form feel even stronger."
+    "kidFact": "Deoxys Speed changes shape to focus on a different battle skill.",
+    "strongFact": "Deoxys Speed is tuned for one job, so its battle style feels sharper."
   },
   {
     "id": 480,
@@ -729,8 +729,8 @@ export const pokemonEntries = [
     "height": 3,
     "weight": 3,
     "relatedSlugs": [],
-    "kidFact": "A Pokémon feared but also respected for stealing away the memories of evildoers.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "kidFact": "A Pokemon feared but also respected for stealing away the memories of evildoers.",
+    "strongFact": "Uxie uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 481,
@@ -751,7 +751,7 @@ export const pokemonEntries = [
     "weight": 3,
     "relatedSlugs": [],
     "kidFact": "Known as the Being of Emotion.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "strongFact": "Mesprit uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 482,
@@ -772,7 +772,7 @@ export const pokemonEntries = [
     "weight": 3,
     "relatedSlugs": [],
     "kidFact": "The dreaded Being of Willpower.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "strongFact": "Azelf uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 483,
@@ -795,8 +795,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "dialga-origin"
     ],
-    "kidFact": "This Pokémon is revered as a deity in Hisuian legend.",
-    "strongFact": "Its Steel and Dragon power makes it a strong pick."
+    "kidFact": "Dialga is a legendary Pokemon connected to time.",
+    "strongFact": "Dialga blends Steel and Dragon power, giving it more than one way to win a battle."
   },
   {
     "id": 10245,
@@ -819,8 +819,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "dialga"
     ],
-    "kidFact": "Origin Dialga is a special Origin form with extra strong power.",
-    "strongFact": "Origin power makes this form feel even stronger."
+    "kidFact": "Origin Dialga shows an older, legendary shape.",
+    "strongFact": "Origin Dialga feels ancient, powerful, and harder to knock back."
   },
   {
     "id": 484,
@@ -843,8 +843,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "palkia-origin"
     ],
-    "kidFact": "This Pokémon is feared as a deity in Hisuian legend.",
-    "strongFact": "Its Water and Dragon power makes it a strong pick."
+    "kidFact": "Palkia is a legendary Pokemon connected to space.",
+    "strongFact": "Palkia blends Water and Dragon power, giving it more than one way to win a battle."
   },
   {
     "id": 10246,
@@ -867,8 +867,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "palkia"
     ],
-    "kidFact": "Origin Palkia is a special Origin form with extra strong power.",
-    "strongFact": "Origin power makes this form feel even stronger."
+    "kidFact": "Origin Palkia shows an older, legendary shape.",
+    "strongFact": "Origin Palkia feels ancient, powerful, and harder to knock back."
   },
   {
     "id": 485,
@@ -891,8 +891,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "heatran-mega"
     ],
-    "kidFact": "Stories tell of this Pokémon being birthed from the boiling magma within Mount Coronet.",
-    "strongFact": "Its Fire and Steel power makes it a strong pick."
+    "kidFact": "Stories tell of Heatran being birthed from the boiling magma within Mount Coronet.",
+    "strongFact": "Heatran blends Fire and Steel power, giving it more than one way to win a battle."
   },
   {
     "id": 10311,
@@ -915,8 +915,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "heatran"
     ],
-    "kidFact": "Mega Heatran is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Heatran is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Heatran powers up fast and makes the fight feel more intense."
   },
   {
     "id": 486,
@@ -937,7 +937,7 @@ export const pokemonEntries = [
     "weight": 4200,
     "relatedSlugs": [],
     "kidFact": "According to legend, Regigigas pulled landmasses together and bound them with rope to create the continent of Hisui.",
-    "strongFact": "Its Normal power makes it a strong pick."
+    "strongFact": "Regigigas uses Normal power to adapt quickly and keep the battle steady."
   },
   {
     "id": 487,
@@ -961,7 +961,7 @@ export const pokemonEntries = [
       "giratina-origin"
     ],
     "kidFact": "There is one Hisuian verse that tells of a powerful light creating a deep shadow.",
-    "strongFact": "Its Ghost and Dragon power makes it a strong pick."
+    "strongFact": "Giratina Altered blends Ghost and Dragon power, giving it more than one way to win a battle."
   },
   {
     "id": 10007,
@@ -984,8 +984,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "giratina-altered"
     ],
-    "kidFact": "Origin Giratina is a special Origin form with extra strong power.",
-    "strongFact": "Origin power makes this form feel even stronger."
+    "kidFact": "Origin Giratina shows an older, legendary shape.",
+    "strongFact": "Origin Giratina feels ancient, powerful, and harder to knock back."
   },
   {
     "id": 488,
@@ -1006,7 +1006,7 @@ export const pokemonEntries = [
     "weight": 856,
     "relatedSlugs": [],
     "kidFact": "Cresselia is reminiscent of the crescent moon.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "strongFact": "Cresselia uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 489,
@@ -1027,7 +1027,7 @@ export const pokemonEntries = [
     "weight": 31,
     "relatedSlugs": [],
     "kidFact": "Can be seen floating offshore during seasons when the seas are warm.",
-    "strongFact": "Its Water power makes it a strong pick."
+    "strongFact": "Phione uses Water power to flow around danger and strike back hard."
   },
   {
     "id": 490,
@@ -1048,7 +1048,7 @@ export const pokemonEntries = [
     "weight": 14,
     "relatedSlugs": [],
     "kidFact": "Rumored to migrate across the oceans and visit Hisui's coastal waters only rarely.",
-    "strongFact": "Its Water power makes it a strong pick."
+    "strongFact": "Manaphy uses Water power to flow around danger and strike back hard."
   },
   {
     "id": 491,
@@ -1071,7 +1071,7 @@ export const pokemonEntries = [
       "darkrai-mega"
     ],
     "kidFact": "On a moonless night, a strange incident occurred in which every one of a village's inhabitants suffered nightmares.",
-    "strongFact": "Its Dark power makes it a strong pick."
+    "strongFact": "Darkrai uses Dark power to strike from tricky angles and keep opponents guessing."
   },
   {
     "id": 10312,
@@ -1093,8 +1093,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "darkrai"
     ],
-    "kidFact": "Mega Darkrai is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Darkrai is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Darkrai powers up fast and makes the fight feel more intense."
   },
   {
     "id": 492,
@@ -1116,8 +1116,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "shaymin-sky"
     ],
-    "kidFact": "When the turning of seasons brings the cruel winter to its end and the joyous people give thanks to the heavens, Shaymin appears and covers the withered land with flowers.",
-    "strongFact": "Its Grass power makes it a strong pick."
+    "kidFact": "Shaymin Land is a rare Mythical Pokemon with Grass power.",
+    "strongFact": "Shaymin Land uses Grass power to use nature power to heal, trap, or strike."
   },
   {
     "id": 10006,
@@ -1140,8 +1140,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "shaymin-land"
     ],
-    "kidFact": "Sky Shaymin is a special Sky form with extra strong power.",
-    "strongFact": "Sky power makes this form feel even stronger."
+    "kidFact": "Sky Shaymin can fly fast and looks braver in this form.",
+    "strongFact": "Its Sky form trades calm grass power for speed and bravery."
   },
   {
     "id": 493,
@@ -1161,8 +1161,8 @@ export const pokemonEntries = [
     "height": 32,
     "weight": 3200,
     "relatedSlugs": [],
-    "kidFact": "It is the heavenly fount from which pours the light that shines across Hisui.",
-    "strongFact": "Its Normal power makes it a strong pick."
+    "kidFact": "Arceus is said to be connected to the beginning of the Pokemon world.",
+    "strongFact": "Arceus uses Normal power to adapt quickly and keep the battle steady."
   },
   {
     "id": 494,
@@ -1184,7 +1184,7 @@ export const pokemonEntries = [
     "weight": 40,
     "relatedSlugs": [],
     "kidFact": "When it shares the infinite energy it creates, that being’s entire body will be overflowing with power.",
-    "strongFact": "Its Psychic and Fire power makes it a strong pick."
+    "strongFact": "Victini blends Psychic and Fire power, giving it more than one way to win a battle."
   },
   {
     "id": 638,
@@ -1205,8 +1205,8 @@ export const pokemonEntries = [
     "height": 21,
     "weight": 2500,
     "relatedSlugs": [],
-    "kidFact": "From the moment it’s born, this Pokémon radiates the air of a leader.",
-    "strongFact": "Its Steel and Fighting power makes it a strong pick."
+    "kidFact": "From the moment it’s born, Cobalion radiates the air of a leader.",
+    "strongFact": "Cobalion blends Steel and Fighting power, giving it more than one way to win a battle."
   },
   {
     "id": 639,
@@ -1227,8 +1227,8 @@ export const pokemonEntries = [
     "height": 19,
     "weight": 2600,
     "relatedSlugs": [],
-    "kidFact": "In Unovan legend, Terrakion battled against humans in an effort to protect other Pokémon.",
-    "strongFact": "Its Rock and Fighting power makes it a strong pick."
+    "kidFact": "In Unovan legend, Terrakion battled against humans in an effort to protect other Pokemon.",
+    "strongFact": "Terrakion blends Rock and Fighting power, giving it more than one way to win a battle."
   },
   {
     "id": 640,
@@ -1250,7 +1250,7 @@ export const pokemonEntries = [
     "weight": 2000,
     "relatedSlugs": [],
     "kidFact": "It darts around opponents with a flurry of quick movements, slicing them up with its horns.",
-    "strongFact": "Its Grass and Fighting power makes it a strong pick."
+    "strongFact": "Virizion blends Grass and Fighting power, giving it more than one way to win a battle."
   },
   {
     "id": 641,
@@ -1272,8 +1272,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "tornadus-therian"
     ],
-    "kidFact": "This storm-stirring Pokémon is said to cause the seasons to turn by whipping up the air.",
-    "strongFact": "Its Flying power makes it a strong pick."
+    "kidFact": "This storm-stirring Pokemon is said to cause the seasons to turn by whipping up the air.",
+    "strongFact": "Tornadus Incarnate uses Flying power to move through the air and dodge danger."
   },
   {
     "id": 10019,
@@ -1295,8 +1295,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "tornadus-incarnate"
     ],
-    "kidFact": "Therian Tornadus is a special Therian form with extra strong power.",
-    "strongFact": "Therian power makes this form feel even stronger."
+    "kidFact": "Therian Tornadus changes into a more animal-like form.",
+    "strongFact": "Therian Tornadus moves differently, giving it a fresh battle rhythm."
   },
   {
     "id": 642,
@@ -1320,7 +1320,7 @@ export const pokemonEntries = [
       "thundurus-therian"
     ],
     "kidFact": "They say this wielder of electricity has waged war with its nemesis, Tornadus, since time immemorial.",
-    "strongFact": "Its Electric and Flying power makes it a strong pick."
+    "strongFact": "Thundurus Incarnate blends Electric and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 10020,
@@ -1343,8 +1343,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "thundurus-incarnate"
     ],
-    "kidFact": "Therian Thundurus is a special Therian form with extra strong power.",
-    "strongFact": "Therian power makes this form feel even stronger."
+    "kidFact": "Therian Thundurus changes into a more animal-like form.",
+    "strongFact": "Therian Thundurus moves differently, giving it a fresh battle rhythm."
   },
   {
     "id": 643,
@@ -1365,8 +1365,8 @@ export const pokemonEntries = [
     "height": 32,
     "weight": 3300,
     "relatedSlugs": [],
-    "kidFact": "According to myth, if people ignore truth and let themselves become consumed by greed, Reshiram will arrive to burn their kingdoms down.",
-    "strongFact": "Its Dragon and Fire power makes it a strong pick."
+    "kidFact": "Reshiram is a rare Legendary Pokemon with Dragon and Fire power.",
+    "strongFact": "Reshiram blends Dragon and Fire power, giving it more than one way to win a battle."
   },
   {
     "id": 644,
@@ -1387,8 +1387,8 @@ export const pokemonEntries = [
     "height": 29,
     "weight": 3450,
     "relatedSlugs": [],
-    "kidFact": "Mythology tells us that if people lose the righteousness in their hearts, their kingdoms will be razed by Zekrom’s lightning.",
-    "strongFact": "Its Dragon and Electric power makes it a strong pick."
+    "kidFact": "Zekrom is a rare Legendary Pokemon with Dragon and Electric power.",
+    "strongFact": "Zekrom blends Dragon and Electric power, giving it more than one way to win a battle."
   },
   {
     "id": 645,
@@ -1412,7 +1412,7 @@ export const pokemonEntries = [
       "landorus-therian"
     ],
     "kidFact": "When the incarnations of wind and of lightning clash, Landorus arrives to quell the conflict.",
-    "strongFact": "Its Ground and Flying power makes it a strong pick."
+    "strongFact": "Landorus Incarnate blends Ground and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 10021,
@@ -1435,8 +1435,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "landorus-incarnate"
     ],
-    "kidFact": "Therian Landorus is a special Therian form with extra strong power.",
-    "strongFact": "Therian power makes this form feel even stronger."
+    "kidFact": "Therian Landorus changes into a more animal-like form.",
+    "strongFact": "Therian Landorus moves differently, giving it a fresh battle rhythm."
   },
   {
     "id": 646,
@@ -1460,8 +1460,8 @@ export const pokemonEntries = [
       "kyurem-black",
       "kyurem-white"
     ],
-    "kidFact": "It appears that this Pokémon uses its powers over ice to freeze its own body in order to stabilize its cellular structure.",
-    "strongFact": "Its Dragon and Ice power makes it a strong pick."
+    "kidFact": "It appears that Kyurem uses its powers over ice to freeze its own body in order to stabilize its cellular structure.",
+    "strongFact": "Kyurem blends Dragon and Ice power, giving it more than one way to win a battle."
   },
   {
     "id": 10022,
@@ -1485,8 +1485,8 @@ export const pokemonEntries = [
       "kyurem",
       "kyurem-white"
     ],
-    "kidFact": "Black Kyurem is a special Fusion form with extra strong power.",
-    "strongFact": "Fusion power makes this form feel even stronger."
+    "kidFact": "Black Kyurem combines two powers into one form.",
+    "strongFact": "Black Kyurem blends two strengths, making its attacks feel heavier."
   },
   {
     "id": 10023,
@@ -1510,8 +1510,8 @@ export const pokemonEntries = [
       "kyurem",
       "kyurem-black"
     ],
-    "kidFact": "White Kyurem is a special Fusion form with extra strong power.",
-    "strongFact": "Fusion power makes this form feel even stronger."
+    "kidFact": "White Kyurem combines two powers into one form.",
+    "strongFact": "White Kyurem blends two strengths, making its attacks feel heavier."
   },
   {
     "id": 647,
@@ -1534,8 +1534,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "keldeo-resolute"
     ],
-    "kidFact": "They say that Keldeo must survive harsh battles and fully develop the horn on its forehead before this Pokémon’s true power will awaken.",
-    "strongFact": "Its Water and Fighting power makes it a strong pick."
+    "kidFact": "Keldeo Ordinary is a rare Mythical Pokemon with Water and Fighting power.",
+    "strongFact": "Keldeo Ordinary blends Water and Fighting power, giving it more than one way to win a battle."
   },
   {
     "id": 10024,
@@ -1558,8 +1558,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "keldeo-ordinary"
     ],
-    "kidFact": "Resolute Keldeo is a special Battle form with extra strong power.",
-    "strongFact": "Battle power makes this form feel even stronger."
+    "kidFact": "Resolute Keldeo changes shape to focus on a different battle skill.",
+    "strongFact": "Resolute Keldeo is tuned for one job, so its battle style feels sharper."
   },
   {
     "id": 648,
@@ -1583,7 +1583,7 @@ export const pokemonEntries = [
       "meloetta-pirouette"
     ],
     "kidFact": "Its melodies are sung with a special vocalization method that can control the feelings of those who hear it.",
-    "strongFact": "Its Normal and Psychic power makes it a strong pick."
+    "strongFact": "Meloetta Aria blends Normal and Psychic power, giving it more than one way to win a battle."
   },
   {
     "id": 10018,
@@ -1606,8 +1606,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "meloetta-aria"
     ],
-    "kidFact": "Pirouette Meloetta is a special Battle form with extra strong power.",
-    "strongFact": "Battle power makes this form feel even stronger."
+    "kidFact": "Pirouette Meloetta changes shape to focus on a different battle skill.",
+    "strongFact": "Pirouette Meloetta is tuned for one job, so its battle style feels sharper."
   },
   {
     "id": 649,
@@ -1628,8 +1628,8 @@ export const pokemonEntries = [
     "height": 15,
     "weight": 825,
     "relatedSlugs": [],
-    "kidFact": "This Pokémon existed 300 million years ago.",
-    "strongFact": "Its Bug and Steel power makes it a strong pick."
+    "kidFact": "Genesect existed 300 million years ago.",
+    "strongFact": "Genesect blends Bug and Steel power, giving it more than one way to win a battle."
   },
   {
     "id": 716,
@@ -1650,7 +1650,7 @@ export const pokemonEntries = [
     "weight": 2150,
     "relatedSlugs": [],
     "kidFact": "When the horns on its head shine in seven colors, it is said to be sharing everlasting life.",
-    "strongFact": "Its Fairy power makes it a strong pick."
+    "strongFact": "Xerneas uses Fairy power to use bright magic and surprising power."
   },
   {
     "id": 717,
@@ -1671,8 +1671,8 @@ export const pokemonEntries = [
     "height": 58,
     "weight": 2030,
     "relatedSlugs": [],
-    "kidFact": "When its life comes to an end, it absorbs the life energy of every living thing and turns into a cocoon once more.",
-    "strongFact": "Its Dark and Flying power makes it a strong pick."
+    "kidFact": "Yveltal is a dark legendary Pokemon with huge wings.",
+    "strongFact": "Yveltal blends Dark and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 718,
@@ -1699,7 +1699,7 @@ export const pokemonEntries = [
       "zygarde-mega"
     ],
     "kidFact": "Some say it can change to an even more powerful form when battling those who threaten the ecosystem.",
-    "strongFact": "Its Dragon and Ground power makes it a strong pick."
+    "strongFact": "Zygarde 50% blends Dragon and Ground power, giving it more than one way to win a battle."
   },
   {
     "id": 10118,
@@ -1725,8 +1725,8 @@ export const pokemonEntries = [
       "zygarde-10",
       "zygarde-mega"
     ],
-    "kidFact": "Zygarde 10% Power Construct is a special Complete form with extra strong power.",
-    "strongFact": "Complete power makes this form feel even stronger."
+    "kidFact": "Zygarde 10% Power Construct is a bigger form that brings more pieces together.",
+    "strongFact": "Zygarde 10% Power Construct feels sturdy because more of its power is awake."
   },
   {
     "id": 10120,
@@ -1752,8 +1752,8 @@ export const pokemonEntries = [
       "zygarde-10",
       "zygarde-mega"
     ],
-    "kidFact": "Complete Zygarde is a special Complete form with extra strong power.",
-    "strongFact": "Complete power makes this form feel even stronger."
+    "kidFact": "Complete Zygarde is a bigger form that brings more pieces together.",
+    "strongFact": "Complete Zygarde feels sturdy because more of its power is awake."
   },
   {
     "id": 10181,
@@ -1779,8 +1779,8 @@ export const pokemonEntries = [
       "zygarde-complete",
       "zygarde-mega"
     ],
-    "kidFact": "Zygarde 10% is a special Complete form with extra strong power.",
-    "strongFact": "Complete power makes this form feel even stronger."
+    "kidFact": "Zygarde 10% is a bigger form that brings more pieces together.",
+    "strongFact": "Zygarde 10% feels sturdy because more of its power is awake."
   },
   {
     "id": 10301,
@@ -1806,8 +1806,8 @@ export const pokemonEntries = [
       "zygarde-complete",
       "zygarde-10"
     ],
-    "kidFact": "Mega Zygarde is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Zygarde is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Zygarde powers up fast and makes the fight feel more intense."
   },
   {
     "id": 719,
@@ -1831,7 +1831,7 @@ export const pokemonEntries = [
       "diancie-mega"
     ],
     "kidFact": "It can instantly create many diamonds by compressing the carbon in the air between its hands.",
-    "strongFact": "Its Rock and Fairy power makes it a strong pick."
+    "strongFact": "Diancie blends Rock and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 10075,
@@ -1854,8 +1854,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "diancie"
     ],
-    "kidFact": "Mega Diancie is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Diancie is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Diancie powers up fast and makes the fight feel more intense."
   },
   {
     "id": 720,
@@ -1878,8 +1878,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "hoopa-unbound"
     ],
-    "kidFact": "It is said to be able to seize anything it desires with its six rings and six huge arms.",
-    "strongFact": "Its Psychic and Ghost power makes it a strong pick."
+    "kidFact": "Hoopa can use rings to move things from far away.",
+    "strongFact": "Hoopa blends Psychic and Ghost power, giving it more than one way to win a battle."
   },
   {
     "id": 10086,
@@ -1902,8 +1902,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "hoopa"
     ],
-    "kidFact": "Unbound Hoopa is a special Unbound form with extra strong power.",
-    "strongFact": "Unbound power makes this form feel even stronger."
+    "kidFact": "Unbound Hoopa is bigger, wilder, and harder to stop.",
+    "strongFact": "Its portals and Dark power make it feel sneaky and huge at the same time."
   },
   {
     "id": 721,
@@ -1925,7 +1925,7 @@ export const pokemonEntries = [
     "weight": 1950,
     "relatedSlugs": [],
     "kidFact": "It expels its internal steam from the arms on its back.",
-    "strongFact": "Its Fire and Water power makes it a strong pick."
+    "strongFact": "Volcanion blends Fire and Water power, giving it more than one way to win a battle."
   },
   {
     "id": 772,
@@ -1945,8 +1945,8 @@ export const pokemonEntries = [
     "height": 19,
     "weight": 1205,
     "relatedSlugs": [],
-    "kidFact": "It was modeled after a mighty Pokémon of myth.",
-    "strongFact": "Its Normal power makes it a strong pick."
+    "kidFact": "It was modeled after a mighty Pokemon of myth.",
+    "strongFact": "Type: Null uses Normal power to adapt quickly and keep the battle steady."
   },
   {
     "id": 773,
@@ -1966,8 +1966,8 @@ export const pokemonEntries = [
     "height": 23,
     "weight": 1005,
     "relatedSlugs": [],
-    "kidFact": "The final factor needed to release this Pokémon’s true power was a strong bond with a Trainer it trusts.",
-    "strongFact": "Its Normal power makes it a strong pick."
+    "kidFact": "The final factor needed to release Silvally’s true power was a strong bond with a Trainer it trusts.",
+    "strongFact": "Silvally uses Normal power to adapt quickly and keep the battle steady."
   },
   {
     "id": 785,
@@ -1988,8 +1988,8 @@ export const pokemonEntries = [
     "height": 18,
     "weight": 205,
     "relatedSlugs": [],
-    "kidFact": "The lightning-wielding guardian deity of Melemele, Tapu Koko is brimming with curiosity and appears before people from time to time.",
-    "strongFact": "Its Electric and Fairy power makes it a strong pick."
+    "kidFact": "Tapu Koko is a rare Legendary Pokemon with Electric and Fairy power.",
+    "strongFact": "Tapu Koko blends Electric and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 786,
@@ -2010,8 +2010,8 @@ export const pokemonEntries = [
     "height": 12,
     "weight": 186,
     "relatedSlugs": [],
-    "kidFact": "Although called a guardian deity, Tapu Lele is devoid of guilt about its cruel disposition and can be described as nature incarnate.",
-    "strongFact": "Its Psychic and Fairy power makes it a strong pick."
+    "kidFact": "Tapu Lele is a rare Legendary Pokemon with Psychic and Fairy power.",
+    "strongFact": "Tapu Lele blends Psychic and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 787,
@@ -2033,7 +2033,7 @@ export const pokemonEntries = [
     "weight": 455,
     "relatedSlugs": [],
     "kidFact": "It makes ringing sounds with its tail to let others know where it is, avoiding unneeded conflicts.",
-    "strongFact": "Its Grass and Fairy power makes it a strong pick."
+    "strongFact": "Tapu Bulu blends Grass and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 788,
@@ -2055,7 +2055,7 @@ export const pokemonEntries = [
     "weight": 212,
     "relatedSlugs": [],
     "kidFact": "Although it’s called a guardian deity, terrible calamities sometimes befall those who recklessly approach Tapu Fini.",
-    "strongFact": "Its Water and Fairy power makes it a strong pick."
+    "strongFact": "Tapu Fini blends Water and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 789,
@@ -2075,8 +2075,8 @@ export const pokemonEntries = [
     "height": 2,
     "weight": 1,
     "relatedSlugs": [],
-    "kidFact": "Cosmog is very curious but not very cautious, often placing itself in danger.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "kidFact": "Cosmog is tiny, light, and full of mystery.",
+    "strongFact": "Cosmog uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 790,
@@ -2096,8 +2096,8 @@ export const pokemonEntries = [
     "height": 1,
     "weight": 9999,
     "relatedSlugs": [],
-    "kidFact": "It sucks in dust from the air at an astounding rate, frantically building up energy within its core as preparation for evolution.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "kidFact": "Cosmoem stores energy inside its tiny body while it gets ready to evolve.",
+    "strongFact": "Cosmoem uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 791,
@@ -2118,8 +2118,8 @@ export const pokemonEntries = [
     "height": 34,
     "weight": 2300,
     "relatedSlugs": [],
-    "kidFact": "Solgaleo was once known as the Beast That Devours the Sun.",
-    "strongFact": "Its Psychic and Steel power makes it a strong pick."
+    "kidFact": "Solgaleo shines like the sun and charges ahead bravely.",
+    "strongFact": "Solgaleo blends Psychic and Steel power, giving it more than one way to win a battle."
   },
   {
     "id": 792,
@@ -2140,8 +2140,8 @@ export const pokemonEntries = [
     "height": 40,
     "weight": 1200,
     "relatedSlugs": [],
-    "kidFact": "It steals the light from its surroundings and then becomes the full moon, showering its own light across the night sky.",
-    "strongFact": "Its Psychic and Ghost power makes it a strong pick."
+    "kidFact": "Lunala shines like the moon and soars through the night.",
+    "strongFact": "Lunala blends Psychic and Ghost power, giving it more than one way to win a battle."
   },
   {
     "id": 800,
@@ -2163,8 +2163,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "necrozma-ultra"
     ],
-    "kidFact": "It needs light to survive, and it goes on a rampage seeking it out.",
-    "strongFact": "Its Psychic power makes it a strong pick."
+    "kidFact": "Necrozma searches for light and can become very powerful.",
+    "strongFact": "Necrozma uses Psychic power to focus, guard itself, and surprise opponents."
   },
   {
     "id": 10157,
@@ -2187,8 +2187,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "necrozma"
     ],
-    "kidFact": "Necrozma Ultra is a special Ultra form with extra strong power.",
-    "strongFact": "Ultra power makes this form feel even stronger."
+    "kidFact": "Ultra Necrozma bursts with bright light power.",
+    "strongFact": "Its light power bursts out fast, bright, and hard to block."
   },
   {
     "id": 801,
@@ -2214,7 +2214,7 @@ export const pokemonEntries = [
       "magearna-original-mega"
     ],
     "kidFact": "Built roughly 500 years ago by a scientist, the part called the Soul-Heart is the actual life-form.",
-    "strongFact": "Its Steel and Fairy power makes it a strong pick."
+    "strongFact": "Magearna blends Steel and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 10147,
@@ -2239,8 +2239,8 @@ export const pokemonEntries = [
       "magearna-mega",
       "magearna-original-mega"
     ],
-    "kidFact": "Magearna Original is a special Origin form with extra strong power.",
-    "strongFact": "Origin power makes this form feel even stronger."
+    "kidFact": "Magearna Original shows an older, legendary shape.",
+    "strongFact": "Magearna Original feels ancient, powerful, and harder to knock back."
   },
   {
     "id": 10317,
@@ -2265,8 +2265,8 @@ export const pokemonEntries = [
       "magearna-original",
       "magearna-original-mega"
     ],
-    "kidFact": "Mega Magearna is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Magearna is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Magearna powers up fast and makes the fight feel more intense."
   },
   {
     "id": 10318,
@@ -2291,8 +2291,8 @@ export const pokemonEntries = [
       "magearna-original",
       "magearna-mega"
     ],
-    "kidFact": "Mega Magearna Original is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Magearna Original is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Magearna Original powers up fast and makes the fight feel more intense."
   },
   {
     "id": 802,
@@ -2313,8 +2313,8 @@ export const pokemonEntries = [
     "height": 7,
     "weight": 222,
     "relatedSlugs": [],
-    "kidFact": "This Pokémon can conceal itself in any shadow, so it went undiscovered for a long time.",
-    "strongFact": "Its Fighting and Ghost power makes it a strong pick."
+    "kidFact": "Marshadow can conceal itself in any shadow, so it went undiscovered for a long time.",
+    "strongFact": "Marshadow blends Fighting and Ghost power, giving it more than one way to win a battle."
   },
   {
     "id": 807,
@@ -2337,7 +2337,7 @@ export const pokemonEntries = [
       "zeraora-mega"
     ],
     "kidFact": "Electricity sparks from the pads on its limbs.",
-    "strongFact": "Its Electric power makes it a strong pick."
+    "strongFact": "Zeraora uses Electric power to move fast and attack with bright bursts of energy."
   },
   {
     "id": 10319,
@@ -2359,8 +2359,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "zeraora"
     ],
-    "kidFact": "Mega Zeraora is a special Mega form with extra strong power.",
-    "strongFact": "Mega power makes this form feel even stronger."
+    "kidFact": "Mega Zeraora is a Mega Evolution with a new battle style.",
+    "strongFact": "Mega Zeraora powers up fast and makes the fight feel more intense."
   },
   {
     "id": 808,
@@ -2381,7 +2381,7 @@ export const pokemonEntries = [
     "weight": 80,
     "relatedSlugs": [],
     "kidFact": "They live as a group, but when the time comes, one strong Meltan will absorb all the others and evolve.",
-    "strongFact": "Its Steel power makes it a strong pick."
+    "strongFact": "Meltan uses Steel power to take big hits and answer with metal power."
   },
   {
     "id": 809,
@@ -2404,7 +2404,7 @@ export const pokemonEntries = [
       "melmetal-gmax"
     ],
     "kidFact": "Centrifugal force is behind the punches of Melmetal’s heavy hex-nut arms.",
-    "strongFact": "Its Steel power makes it a strong pick."
+    "strongFact": "Melmetal uses Steel power to take big hits and answer with metal power."
   },
   {
     "id": 10208,
@@ -2426,8 +2426,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "melmetal"
     ],
-    "kidFact": "Melmetal Gmax is a special Gigantamax form with extra strong power.",
-    "strongFact": "Gigantamax power makes this form feel even stronger."
+    "kidFact": "Melmetal Gmax grows huge in its Gigantamax form.",
+    "strongFact": "Melmetal Gmax uses giant-size power to make battles feel massive."
   },
   {
     "id": 888,
@@ -2449,8 +2449,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "zacian-crowned"
     ],
-    "kidFact": "This Pokémon has slumbered for many years.",
-    "strongFact": "Its Fairy power makes it a strong pick."
+    "kidFact": "Zacian is a heroic Pokemon that fights with sword-like power.",
+    "strongFact": "Zacian uses Fairy power to use bright magic and surprising power."
   },
   {
     "id": 10188,
@@ -2473,8 +2473,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "zacian"
     ],
-    "kidFact": "Crowned Zacian is a special Crowned form with extra strong power.",
-    "strongFact": "Crowned power makes this form feel even stronger."
+    "kidFact": "Crowned Zacian carries a shining sword for battle.",
+    "strongFact": "Its sword style makes Fairy and Steel attacks feel quick and heroic."
   },
   {
     "id": 889,
@@ -2496,8 +2496,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "zamazenta-crowned"
     ],
-    "kidFact": "This Pokémon slept for aeons while in the form of a statue.",
-    "strongFact": "Its Fighting power makes it a strong pick."
+    "kidFact": "Zamazenta is a heroic Pokemon that protects with shield-like power.",
+    "strongFact": "Zamazenta uses Fighting power to hit hard up close and keep battling."
   },
   {
     "id": 10189,
@@ -2520,8 +2520,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "zamazenta"
     ],
-    "kidFact": "Crowned Zamazenta is a special Crowned form with extra strong power.",
-    "strongFact": "Crowned power makes this form feel even stronger."
+    "kidFact": "Crowned Zamazenta carries a mighty shield for battle.",
+    "strongFact": "Its shield style helps it stand firm and protect the battle."
   },
   {
     "id": 890,
@@ -2544,8 +2544,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "eternatus-eternamax"
     ],
-    "kidFact": "It was inside a meteorite that fell 20,000 years ago.",
-    "strongFact": "Its Poison and Dragon power makes it a strong pick."
+    "kidFact": "Eternatus came from a meteor and holds strange dragon energy.",
+    "strongFact": "Eternatus blends Poison and Dragon power, giving it more than one way to win a battle."
   },
   {
     "id": 10190,
@@ -2568,8 +2568,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "eternatus"
     ],
-    "kidFact": "Eternamax Eternatus is a special Eternamax form with extra strong power.",
-    "strongFact": "Eternamax power makes this form feel even stronger."
+    "kidFact": "Eternamax Eternatus is a huge form filled with wild energy.",
+    "strongFact": "Its giant shape makes every attack feel like a boss battle."
   },
   {
     "id": 891,
@@ -2589,8 +2589,8 @@ export const pokemonEntries = [
     "height": 6,
     "weight": 120,
     "relatedSlugs": [],
-    "kidFact": "If Kubfu pulls the long white hair on its head, its fighting spirit heightens and power wells up from the depths of its belly.",
-    "strongFact": "Its Fighting power makes it a strong pick."
+    "kidFact": "Kubfu is a rare Legendary Pokemon with Fighting power.",
+    "strongFact": "Kubfu uses Fighting power to hit hard up close and keep battling."
   },
   {
     "id": 892,
@@ -2614,8 +2614,8 @@ export const pokemonEntries = [
       "urshifu-single-strike-gmax",
       "urshifu-rapid-strike-gmax"
     ],
-    "kidFact": "Inhabiting the mountains of a distant region, this Pokémon races across sheer cliffs, training its legs and refining its moves.",
-    "strongFact": "Its Fighting and Dark power makes it a strong pick."
+    "kidFact": "Urshifu Single Strike is a rare Legendary Pokemon with Fighting and Dark power.",
+    "strongFact": "Urshifu Single Strike blends Fighting and Dark power, giving it more than one way to win a battle."
   },
   {
     "id": 10226,
@@ -2639,8 +2639,8 @@ export const pokemonEntries = [
       "urshifu-single-strike",
       "urshifu-rapid-strike-gmax"
     ],
-    "kidFact": "Urshifu Single Strike Gmax is a special Gigantamax form with extra strong power.",
-    "strongFact": "Gigantamax power makes this form feel even stronger."
+    "kidFact": "Urshifu Single Strike Gmax grows huge in its Gigantamax form.",
+    "strongFact": "Urshifu Single Strike Gmax uses giant-size power to make battles feel massive."
   },
   {
     "id": 10227,
@@ -2664,8 +2664,8 @@ export const pokemonEntries = [
       "urshifu-single-strike",
       "urshifu-single-strike-gmax"
     ],
-    "kidFact": "Urshifu Rapid Strike Gmax is a special Gigantamax form with extra strong power.",
-    "strongFact": "Gigantamax power makes this form feel even stronger."
+    "kidFact": "Urshifu Rapid Strike Gmax grows huge in its Gigantamax form.",
+    "strongFact": "Urshifu Rapid Strike Gmax uses giant-size power to make battles feel massive."
   },
   {
     "id": 893,
@@ -2687,7 +2687,7 @@ export const pokemonEntries = [
     "weight": 700,
     "relatedSlugs": [],
     "kidFact": "Once the vines on Zarude’s body tear off, they become nutrients in the soil.",
-    "strongFact": "Its Dark and Grass power makes it a strong pick."
+    "strongFact": "Zarude blends Dark and Grass power, giving it more than one way to win a battle."
   },
   {
     "id": 894,
@@ -2708,7 +2708,7 @@ export const pokemonEntries = [
     "weight": 1450,
     "relatedSlugs": [],
     "kidFact": "Its entire body is made up of a single organ that generates electrical energy.",
-    "strongFact": "Its Electric power makes it a strong pick."
+    "strongFact": "Regieleki uses Electric power to move fast and attack with bright bursts of energy."
   },
   {
     "id": 895,
@@ -2729,7 +2729,7 @@ export const pokemonEntries = [
     "weight": 2000,
     "relatedSlugs": [],
     "kidFact": "Its body is composed of crystallized dragon energy.",
-    "strongFact": "Its Dragon power makes it a strong pick."
+    "strongFact": "Regidrago uses Dragon power to bring huge ancient power into battle."
   },
   {
     "id": 896,
@@ -2750,7 +2750,7 @@ export const pokemonEntries = [
     "weight": 8000,
     "relatedSlugs": [],
     "kidFact": "Glastrier has tremendous physical strength, and the mask of ice covering its face is 100 times harder than diamond.",
-    "strongFact": "Its Ice power makes it a strong pick."
+    "strongFact": "Glastrier uses Ice power to slow opponents down and strike with freezing power."
   },
   {
     "id": 897,
@@ -2771,7 +2771,7 @@ export const pokemonEntries = [
     "weight": 445,
     "relatedSlugs": [],
     "kidFact": "As it dashes through the night, Spectrier absorbs the life-force of sleeping creatures.",
-    "strongFact": "Its Ghost power makes it a strong pick."
+    "strongFact": "Spectrier uses Ghost power to slip around attacks and surprise opponents."
   },
   {
     "id": 898,
@@ -2793,7 +2793,7 @@ export const pokemonEntries = [
     "weight": 77,
     "relatedSlugs": [],
     "kidFact": "Calyrex is known in legend as a king that ruled over Galar in ancient times.",
-    "strongFact": "Its Psychic and Grass power makes it a strong pick."
+    "strongFact": "Calyrex blends Psychic and Grass power, giving it more than one way to win a battle."
   },
   {
     "id": 905,
@@ -2817,7 +2817,7 @@ export const pokemonEntries = [
       "enamorus-therian"
     ],
     "kidFact": "When it flies to this land from across the sea, the bitter winter comes to an end.",
-    "strongFact": "Its Fairy and Flying power makes it a strong pick."
+    "strongFact": "Enamorus Incarnate blends Fairy and Flying power, giving it more than one way to win a battle."
   },
   {
     "id": 10249,
@@ -2840,8 +2840,8 @@ export const pokemonEntries = [
     "relatedSlugs": [
       "enamorus-incarnate"
     ],
-    "kidFact": "Therian Enamorus is a special Therian form with extra strong power.",
-    "strongFact": "Therian power makes this form feel even stronger."
+    "kidFact": "Therian Enamorus changes into a more animal-like form.",
+    "strongFact": "Therian Enamorus moves differently, giving it a fresh battle rhythm."
   },
   {
     "id": 1001,
@@ -2862,8 +2862,8 @@ export const pokemonEntries = [
     "height": 15,
     "weight": 742,
     "relatedSlugs": [],
-    "kidFact": "It drains the life-force from vegetation, causing nearby forests to instantly wither and fields to turn barren.",
-    "strongFact": "Its Dark and Grass power makes it a strong pick."
+    "kidFact": "Wo-Chien is a dark grass Pokemon wrapped in old wooden tablets.",
+    "strongFact": "Wo Chien blends Dark and Grass power, giving it more than one way to win a battle."
   },
   {
     "id": 1002,
@@ -2884,8 +2884,8 @@ export const pokemonEntries = [
     "height": 19,
     "weight": 1522,
     "relatedSlugs": [],
-    "kidFact": "The hatred of those who perished by the sword long ago has clad itself in snow and become a Pokémon.",
-    "strongFact": "Its Dark and Ice power makes it a strong pick."
+    "kidFact": "Chien-Pao is a fast dark Pokemon with icy sword-like fangs.",
+    "strongFact": "Chien Pao blends Dark and Ice power, giving it more than one way to win a battle."
   },
   {
     "id": 1003,
@@ -2906,8 +2906,8 @@ export const pokemonEntries = [
     "height": 27,
     "weight": 6997,
     "relatedSlugs": [],
-    "kidFact": "It slowly brings its exceedingly heavy head down upon the ground, splitting the earth open with huge fissures that run over 160 feet deep.",
-    "strongFact": "Its Dark and Ground power makes it a strong pick."
+    "kidFact": "Ting-Lu is a heavy dark Pokemon with a giant bowl-like head.",
+    "strongFact": "Ting Lu blends Dark and Ground power, giving it more than one way to win a battle."
   },
   {
     "id": 1004,
@@ -2928,8 +2928,8 @@ export const pokemonEntries = [
     "height": 4,
     "weight": 49,
     "relatedSlugs": [],
-    "kidFact": "The envy accumulated within curved beads that sparked multiple conflicts has clad itself in fire and become a Pokémon.",
-    "strongFact": "Its Dark and Fire power makes it a strong pick."
+    "kidFact": "Chi-Yu is a tiny dark Pokemon with fiery beads.",
+    "strongFact": "Chi Yu blends Dark and Fire power, giving it more than one way to win a battle."
   },
   {
     "id": 1007,
@@ -2950,8 +2950,8 @@ export const pokemonEntries = [
     "height": 25,
     "weight": 3030,
     "relatedSlugs": [],
-    "kidFact": "This Pokémon resembles Cyclizar, but it is far burlier and more ferocious.",
-    "strongFact": "Its Fighting and Dragon power makes it a strong pick."
+    "kidFact": "Koraidon resembles Cyclizar, but it is far burlier and more ferocious.",
+    "strongFact": "Koraidon blends Fighting and Dragon power, giving it more than one way to win a battle."
   },
   {
     "id": 1008,
@@ -2973,7 +2973,7 @@ export const pokemonEntries = [
     "weight": 2400,
     "relatedSlugs": [],
     "kidFact": "This seems to be the Iron Serpent mentioned in an old book.",
-    "strongFact": "Its Electric and Dragon power makes it a strong pick."
+    "strongFact": "Miraidon blends Electric and Dragon power, giving it more than one way to win a battle."
   },
   {
     "id": 1014,
@@ -2995,7 +2995,7 @@ export const pokemonEntries = [
     "weight": 922,
     "relatedSlugs": [],
     "kidFact": "Okidogi is a ruffian with a short temper.",
-    "strongFact": "Its Poison and Fighting power makes it a strong pick."
+    "strongFact": "Okidogi blends Poison and Fighting power, giving it more than one way to win a battle."
   },
   {
     "id": 1015,
@@ -3017,7 +3017,7 @@ export const pokemonEntries = [
     "weight": 122,
     "relatedSlugs": [],
     "kidFact": "Munkidori keeps itself somewhere safe while it toys with its foes, using psychokinesis to induce intense dizziness.",
-    "strongFact": "Its Poison and Psychic power makes it a strong pick."
+    "strongFact": "Munkidori blends Poison and Psychic power, giving it more than one way to win a battle."
   },
   {
     "id": 1016,
@@ -3038,8 +3038,8 @@ export const pokemonEntries = [
     "height": 14,
     "weight": 301,
     "relatedSlugs": [],
-    "kidFact": "Fezandipiti beats its glossy wings to scatter pheromones that captivate people and Pokémon.",
-    "strongFact": "Its Poison and Fairy power makes it a strong pick."
+    "kidFact": "Fezandipiti beats its glossy wings to scatter pheromones that captivate people and Pokemon.",
+    "strongFact": "Fezandipiti blends Poison and Fairy power, giving it more than one way to win a battle."
   },
   {
     "id": 1017,
@@ -3063,8 +3063,8 @@ export const pokemonEntries = [
       "ogerpon-hearthflame-mask",
       "ogerpon-cornerstone-mask"
     ],
-    "kidFact": "This mischief-loving Pokémon is full of curiosity.",
-    "strongFact": "Its Grass power makes it a strong pick."
+    "kidFact": "Ogerpon wears masks that change how it battles.",
+    "strongFact": "Ogerpon uses Grass power to use nature power to heal, trap, or strike."
   },
   {
     "id": 10273,
@@ -3089,8 +3089,8 @@ export const pokemonEntries = [
       "ogerpon-hearthflame-mask",
       "ogerpon-cornerstone-mask"
     ],
-    "kidFact": "Ogerpon Wellspring Mask is a special Mask form with extra strong power.",
-    "strongFact": "Mask power makes this form feel even stronger."
+    "kidFact": "Ogerpon Wellspring Mask wears a mask that changes its power.",
+    "strongFact": "Ogerpon Wellspring Mask uses its mask to switch up the battle plan."
   },
   {
     "id": 10274,
@@ -3115,8 +3115,8 @@ export const pokemonEntries = [
       "ogerpon-wellspring-mask",
       "ogerpon-cornerstone-mask"
     ],
-    "kidFact": "Ogerpon Hearthflame Mask is a special Mask form with extra strong power.",
-    "strongFact": "Mask power makes this form feel even stronger."
+    "kidFact": "Ogerpon Hearthflame Mask wears a mask that changes its power.",
+    "strongFact": "Ogerpon Hearthflame Mask uses its mask to switch up the battle plan."
   },
   {
     "id": 10275,
@@ -3141,8 +3141,8 @@ export const pokemonEntries = [
       "ogerpon-wellspring-mask",
       "ogerpon-hearthflame-mask"
     ],
-    "kidFact": "Ogerpon Cornerstone Mask is a special Mask form with extra strong power.",
-    "strongFact": "Mask power makes this form feel even stronger."
+    "kidFact": "Ogerpon Cornerstone Mask wears a mask that changes its power.",
+    "strongFact": "Ogerpon Cornerstone Mask uses its mask to switch up the battle plan."
   },
   {
     "id": 1024,
@@ -3165,8 +3165,8 @@ export const pokemonEntries = [
       "terapagos-terastal",
       "terapagos-stellar"
     ],
-    "kidFact": "It’s thought that this Pokémon lived in ancient Paldea until it got caught in seismic shifts and went extinct.",
-    "strongFact": "Its Normal power makes it a strong pick."
+    "kidFact": "Terapagos has a sparkling shell filled with crystal energy.",
+    "strongFact": "Terapagos uses Normal power to adapt quickly and keep the battle steady."
   },
   {
     "id": 10276,
@@ -3189,8 +3189,8 @@ export const pokemonEntries = [
       "terapagos",
       "terapagos-stellar"
     ],
-    "kidFact": "Terastal Terapagos is a special Tera form with extra strong power.",
-    "strongFact": "Tera power makes this form feel even stronger."
+    "kidFact": "Terastal Terapagos shines with Terastal energy.",
+    "strongFact": "Terastal Terapagos uses crystal power to make the battle sparkle and hit hard."
   },
   {
     "id": 10277,
@@ -3213,8 +3213,8 @@ export const pokemonEntries = [
       "terapagos",
       "terapagos-terastal"
     ],
-    "kidFact": "Stellar Terapagos is a special Tera form with extra strong power.",
-    "strongFact": "Tera power makes this form feel even stronger."
+    "kidFact": "Stellar Terapagos shines with Terastal energy.",
+    "strongFact": "Stellar Terapagos uses crystal power to make the battle sparkle and hit hard."
   },
   {
     "id": 1025,
@@ -3236,6 +3236,6 @@ export const pokemonEntries = [
     "weight": 3,
     "relatedSlugs": [],
     "kidFact": "Its peach-shaped shell serves as storage for a potent poison.",
-    "strongFact": "Its Poison and Ghost power makes it a strong pick."
+    "strongFact": "Pecharunt blends Poison and Ghost power, giving it more than one way to win a battle."
   }
 ];

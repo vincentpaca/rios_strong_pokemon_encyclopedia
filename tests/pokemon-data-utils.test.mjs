@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
+  buildKidFact,
+  buildStrongFact,
   cleanFlavorText,
   formatPokemonName,
   getFormCategory,
@@ -34,4 +36,32 @@ test('includes default varieties and major non-default forms only', () => {
 
 test('cleans flavor text into one readable sentence', () => {
   assert.equal(cleanFlavorText('A strong\nPokemon.\fIt runs fast.'), 'A strong Pokemon.');
+});
+
+test('writes form facts without generic repeated copy', () => {
+  const entry = {
+    name: 'Mega Mewtwo X',
+    slug: 'mewtwo-mega-x',
+    category: 'Legendary',
+    types: ['psychic', 'fighting'],
+    formCategory: 'Mega',
+    flavorText: 'Mewtwo was created by a scientist after years of gene splicing and DNA engineering experiments.',
+  };
+
+  assert.equal(buildKidFact(entry), 'Mega Mewtwo X is a Mega Evolution built for close-up battles.');
+  assert.equal(buildStrongFact(entry), 'It mixes Psychic focus with Fighting strength, so it can strike with mind power and muscle.');
+});
+
+test('writes named type facts for regular Pokemon', () => {
+  const entry = {
+    name: 'Cosmoem',
+    slug: 'cosmoem',
+    category: 'Legendary',
+    types: ['psychic'],
+    formCategory: null,
+    flavorText: 'It sucks in dust from the air at an astounding rate.',
+  };
+
+  assert.equal(buildKidFact(entry), 'Cosmoem stores energy inside its tiny body while it gets ready to evolve.');
+  assert.equal(buildStrongFact(entry), 'Cosmoem uses Psychic power to focus, guard itself, and surprise opponents.');
 });
