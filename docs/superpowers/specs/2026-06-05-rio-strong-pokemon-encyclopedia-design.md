@@ -94,7 +94,7 @@ Avoid text-heavy cards, homemade fake type symbols, and desktop-first layouts sq
 
 ## Data And Assets
 
-Use generated local data for speed and reliability. The generation script should fetch or derive:
+Use generated local data for speed, reliability, and static deployment. The generation script should fetch or derive:
 
 - Pokemon id and slug.
 - Display name.
@@ -114,6 +114,22 @@ Preferred asset sources:
 - A complete Pokemon type icon asset set for type symbols, stored locally or referenced through stable URLs.
 
 The site should tolerate missing shiny art by showing a graceful fallback or hiding that panel for that Pokemon.
+
+## Static Deployment
+
+The finished website must be deployable as a plain static site. After build, the output directory should contain HTML, CSS, JavaScript, and asset files that can be uploaded to any static host.
+
+Deployment constraints:
+
+- No Node, Python, server process, database, or serverless function should be required at runtime.
+- The browser app should not need live PokeAPI calls to render the encyclopedia.
+- Pokemon data should be generated before build and bundled with the static assets.
+- Type icon assets should be bundled locally when practical, or referenced through stable static URLs.
+- Pokemon sprite and artwork URLs can reference stable static image URLs, but the UI must handle image failures gracefully.
+- The app should use client-side routing or hash routing in a way that works on static hosts without custom rewrite rules.
+- The build should produce a deployable `dist/` directory.
+
+Suitable hosts include GitHub Pages, Netlify static deploys, Vercel static output, Cloudflare Pages, S3 static hosting, or any basic web server that serves files.
 
 ## Architecture
 
