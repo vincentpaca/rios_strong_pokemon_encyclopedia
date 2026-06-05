@@ -81,6 +81,7 @@ test('renders the home shell with title, filters, and tappable Pokemon cards', (
 test('renders graphical Pokemon cards with type icon orbs and form ribbons', () => {
   const html = renderPokemonCard(entries[1]);
 
+  assert.match(html, /motion-card/);
   assert.match(html, /form-ribbon/);
   assert.match(html, /Mega Mewtwo X/);
   assert.match(html, /class="type-orb type-psychic"/);
@@ -92,7 +93,12 @@ test('renders graphical Pokemon cards with type icon orbs and form ribbons', () 
 test('renders a detail page with normal, shiny, facts, and related forms', () => {
   const html = renderDetailView(entries[0], [entries[1]]);
 
+  assert.match(html, /class="detail-view[^"]*motion-page"/);
   assert.match(html, /role="region" aria-label="Pokemon detail"/);
+  assert.match(html, /class="detail-title motion-enter motion-delay-1"/);
+  assert.match(html, /class="detail-art-grid motion-enter motion-delay-2"/);
+  assert.match(html, /class="fact-strip motion-enter motion-delay-3"/);
+  assert.match(html, /class="story-panels motion-enter motion-delay-4"/);
   assert.match(html, /Normal/);
   assert.match(html, /Shiny/);
   assert.match(html, /Mewtwo is a very strong Psychic Pokemon./);
@@ -110,6 +116,7 @@ test('renders a stable four-action mobile command bar', () => {
   });
 
   assert.match(html, /class="bottom-nav"/);
+  assert.match(html, /class="site-shell is-detail motion-page"/);
   assert.match(html, /data-action="back"/);
   assert.match(html, /aria-label="Back"/);
   assert.match(html, /aria-label="Home"/);

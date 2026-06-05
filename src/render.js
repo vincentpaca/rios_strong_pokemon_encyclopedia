@@ -99,7 +99,7 @@ export function renderPokemonCard(entry, { compact = false } = {}) {
     : '';
 
   return `
-    <button class="pokemon-card type-card-${primaryType}${compact ? ' pokemon-card--compact' : ''}" type="button" data-slug="${escapeAttribute(entry.slug)}" aria-label="Open ${escapeAttribute(entry.name)}">
+    <button class="pokemon-card type-card-${primaryType}${compact ? ' pokemon-card--compact' : ''} motion-card" type="button" data-slug="${escapeAttribute(entry.slug)}" aria-label="Open ${escapeAttribute(entry.name)}">
       <span class="card-energy" aria-hidden="true"></span>
       <span class="category-mark">${escapeHtml(entry.category)}</span>
       ${ribbon}
@@ -118,7 +118,7 @@ function renderStrongRail(entries) {
   const picks = getStrongPicks(entries);
 
   return `
-    <section class="strong-rail" aria-label="Rio strong picks">
+    <section class="strong-rail motion-enter motion-delay-2" aria-label="Rio strong picks">
       <div class="section-heading">
         <span>Rio's power picks</span>
         <strong>${picks.length}</strong>
@@ -135,7 +135,7 @@ function renderHero(entries) {
   const totalForms = entries.filter((entry) => entry.formCategory).length;
 
   return `
-    <header class="hero">
+    <header class="hero motion-enter">
       <div class="hero-copy">
         <p class="hero-kicker">Rio's power dex</p>
         <h1 class="pokemon-title">Rio's Strong Pokemon Encyclopedia</h1>
@@ -160,7 +160,7 @@ function renderSearchAndFilters(entries, filters) {
   const forms = getFormFilters(entries);
 
   return `
-    <section class="control-band" aria-label="Find Pokemon">
+    <section class="control-band motion-enter motion-delay-1" aria-label="Find Pokemon">
       <label class="search-box" for="pokemon-search">
         <i data-lucide="search" aria-hidden="true"></i>
         <input id="pokemon-search" type="search" value="${escapeAttribute(filters.query)}" placeholder="Search" autocomplete="off" aria-label="Search Pokemon" />
@@ -183,7 +183,7 @@ function renderGrid(entries) {
   }
 
   return `
-    <section class="grid-section" id="all-pokemon">
+    <section class="grid-section motion-enter motion-delay-3" id="all-pokemon">
       <div class="section-heading">
         <span>All strong Pokemon</span>
         <strong>${entries.length}</strong>
@@ -226,7 +226,7 @@ function renderRelatedForms(related) {
   }
 
   return `
-    <section class="related-forms" aria-label="Related forms">
+    <section class="related-forms motion-enter motion-delay-5" aria-label="Related forms">
       <div class="section-heading">
         <span>Other forms</span>
         <strong>${related.length}</strong>
@@ -246,18 +246,18 @@ export function renderDetailView(entry, related = []) {
   const types = entry.types.map((type) => renderTypeOrb(type, { label: true })).join('');
 
   return `
-    <section class="detail-view type-detail-${cssToken(entry.types[0])}" role="region" aria-label="Pokemon detail">
+    <section class="detail-view type-detail-${cssToken(entry.types[0])} motion-page" role="region" aria-label="Pokemon detail">
       <div class="detail-topbar">
         <span class="detail-eyebrow">Pokemon profile</span>
         <span class="detail-number">#${String(entry.id).padStart(3, '0')}</span>
       </div>
       <div class="detail-hero">
-        <div class="detail-title">
+        <div class="detail-title motion-enter motion-delay-1">
           <p>${escapeHtml(entry.category)} ${escapeHtml(entry.generation)}</p>
           <h2>${escapeHtml(entry.name)}</h2>
           <div class="detail-types">${types}</div>
         </div>
-        <div class="detail-art-grid">
+        <div class="detail-art-grid motion-enter motion-delay-2">
           <figure class="art-panel normal-panel">
             <figcaption>Normal</figcaption>
             ${renderImage({ src: entry.artwork, alt: `${entry.name} normal`, className: 'detail-art', eager: true })}
@@ -268,12 +268,12 @@ export function renderDetailView(entry, related = []) {
           </figure>
         </div>
       </div>
-      <div class="fact-strip">
+      <div class="fact-strip motion-enter motion-delay-3">
         <span><strong>Type</strong>${escapeHtml(entry.types.map(typeLabel).join(' / '))}</span>
         <span><strong>Size</strong>${escapeHtml(formatHeight(entry.height))}</span>
         <span><strong>Weight</strong>${escapeHtml(formatWeight(entry.weight))}</span>
       </div>
-      <div class="story-panels">
+      <div class="story-panels motion-enter motion-delay-4">
         <article class="story-panel">
           <i data-lucide="book-open" aria-hidden="true"></i>
           <p>${escapeHtml(entry.kidFact)}</p>
@@ -304,7 +304,7 @@ export function renderApp({ entries, filteredEntries, selected, related, filters
     : renderHome({ entries, filteredEntries, filters });
 
   return `
-    <div class="site-shell ${isDetail ? 'is-detail' : 'is-home'}">
+    <div class="site-shell ${isDetail ? 'is-detail' : 'is-home'} motion-page">
       <main>
         ${content}
       </main>
