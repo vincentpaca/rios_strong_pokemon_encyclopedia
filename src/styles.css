@@ -27,7 +27,8 @@
 html {
   min-width: 320px;
   background: var(--black);
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -45,6 +46,7 @@ body {
 button,
 input {
   font: inherit;
+  touch-action: manipulation;
 }
 
 button {
@@ -289,6 +291,7 @@ main {
   border: 0;
   outline: 0;
   color: var(--cream);
+  font-size: 16px;
   background: transparent;
 }
 
@@ -390,10 +393,8 @@ main {
   scroll-snap-align: start;
   transform: translateZ(0);
   transition:
-    transform 180ms ease,
-    border-color 180ms ease,
-    box-shadow 180ms ease;
-  animation: card-pop 420ms ease backwards;
+    border-color 120ms ease,
+    box-shadow 120ms ease;
 }
 
 .pokemon-card:nth-child(3n + 2) {
@@ -405,7 +406,7 @@ main {
 }
 
 .pokemon-card:active {
-  transform: scale(0.965) translateY(2px);
+  border-color: rgba(255, 255, 255, 0.34);
 }
 
 .pokemon-card:focus-visible {
@@ -498,10 +499,6 @@ main {
   object-fit: contain;
   filter: drop-shadow(0 16px 12px rgba(0, 0, 0, 0.5));
   transition: transform 180ms ease;
-}
-
-.pokemon-card:active .card-sprite {
-  transform: translateY(-5px) scale(1.06);
 }
 
 .card-footer {
@@ -651,7 +648,7 @@ main {
   margin-bottom: 12px;
 }
 
-.back-button,
+.detail-eyebrow,
 .primary-action {
   display: inline-flex;
   align-items: center;
@@ -666,9 +663,10 @@ main {
   background: rgba(255, 255, 255, 0.09);
 }
 
-.back-button svg {
-  width: 19px;
-  height: 19px;
+.detail-eyebrow {
+  color: rgba(255, 248, 231, 0.8);
+  font-size: 0.78rem;
+  text-transform: uppercase;
 }
 
 .detail-number {
@@ -864,50 +862,58 @@ main {
 
 .bottom-nav {
   position: fixed;
-  right: 12px;
-  bottom: max(10px, env(safe-area-inset-bottom));
-  left: 12px;
+  right: 10px;
+  bottom: max(8px, env(safe-area-inset-bottom));
+  left: 10px;
   z-index: 40;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  min-height: 62px;
-  padding: 7px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  min-height: 68px;
+  padding: 6px;
   border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 999px;
-  background: rgba(10, 4, 8, 0.86);
-  backdrop-filter: blur(18px);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.48);
+  border-radius: var(--radius);
+  background: rgba(10, 4, 8, 0.96);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.46);
 }
 
 .bottom-nav button {
   display: grid;
-  grid-template-columns: 22px auto;
-  gap: 5px;
-  align-items: center;
+  grid-template-rows: 22px auto;
+  gap: 3px;
+  align-content: center;
   justify-content: center;
   min-width: 0;
-  min-height: 48px;
-  border: 0;
-  border-radius: 999px;
+  min-height: 54px;
+  padding: 5px 3px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
   color: rgba(255, 248, 231, 0.78);
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   font-weight: 900;
-  background: transparent;
+  line-height: 1;
+  background: rgba(255, 255, 255, 0.06);
+  white-space: nowrap;
+}
+
+.bottom-nav button:active {
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .bottom-nav button.is-active {
   color: #18040a;
+  border-color: transparent;
   background: linear-gradient(135deg, var(--yellow), var(--pink-soft));
+}
+
+.bottom-nav button.is-muted {
+  color: rgba(255, 248, 231, 0.36);
 }
 
 .bottom-nav svg {
   width: 19px;
   height: 19px;
-}
-
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: 260ms;
+  justify-self: center;
 }
 
 @keyframes hero-float {
@@ -939,17 +945,6 @@ main {
   50% {
     opacity: 1;
     transform: scale(1.25);
-  }
-}
-
-@keyframes card-pop {
-  from {
-    opacity: 0;
-    transform: translateY(18px) scale(0.96);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
   }
 }
 
@@ -1059,7 +1054,7 @@ main {
   .bottom-nav {
     right: 50%;
     left: auto;
-    width: min(420px, calc(100vw - 28px));
+    width: min(480px, calc(100vw - 28px));
     transform: translateX(50%);
   }
 }

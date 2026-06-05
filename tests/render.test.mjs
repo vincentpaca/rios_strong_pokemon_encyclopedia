@@ -98,3 +98,21 @@ test('renders a detail page with normal, shiny, facts, and related forms', () =>
   assert.match(html, /Mewtwo is a very strong Psychic Pokemon./);
   assert.match(html, /Mega Mewtwo X/);
 });
+
+test('renders a stable four-action mobile command bar', () => {
+  const html = renderApp({
+    entries,
+    filteredEntries: entries,
+    selected: entries[0],
+    related: [entries[1]],
+    filters: { query: '', category: 'All', form: 'All' },
+    view: 'detail',
+  });
+
+  assert.match(html, /class="bottom-nav"/);
+  assert.match(html, /data-action="back"/);
+  assert.match(html, /aria-label="Back"/);
+  assert.match(html, /aria-label="Home"/);
+  assert.match(html, /aria-label="Random Pokemon"/);
+  assert.match(html, /aria-label="Back to top"/);
+});

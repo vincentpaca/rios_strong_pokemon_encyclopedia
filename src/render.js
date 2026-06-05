@@ -196,8 +196,14 @@ function renderGrid(entries) {
 }
 
 function renderBottomNav(view) {
+  const isDetail = view === 'detail';
+
   return `
     <nav class="bottom-nav" aria-label="Quick actions">
+      <button type="button" data-action="back" class="${isDetail ? '' : 'is-muted'}" aria-label="Back" aria-disabled="${isDetail ? 'false' : 'true'}">
+        <i data-lucide="chevron-left" aria-hidden="true"></i>
+        <span>Back</span>
+      </button>
       <button type="button" data-action="home" class="${view === 'home' ? 'is-active' : ''}" aria-label="Home">
         <i data-lucide="home" aria-hidden="true"></i>
         <span>Home</span>
@@ -242,10 +248,7 @@ export function renderDetailView(entry, related = []) {
   return `
     <section class="detail-view type-detail-${cssToken(entry.types[0])}" role="region" aria-label="Pokemon detail">
       <div class="detail-topbar">
-        <button class="back-button" type="button" data-action="home">
-          <i data-lucide="chevron-left" aria-hidden="true"></i>
-          <span>All Pokemon</span>
-        </button>
+        <span class="detail-eyebrow">Pokemon profile</span>
         <span class="detail-number">#${String(entry.id).padStart(3, '0')}</span>
       </div>
       <div class="detail-hero">

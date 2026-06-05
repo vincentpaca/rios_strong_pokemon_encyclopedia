@@ -3,7 +3,6 @@ import { filterPokemon, findPokemon, getRelatedForms } from './lib/pokemon.js';
 import { renderApp } from './render.js';
 
 const root = document.querySelector('#root');
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const state = {
   filters: {
@@ -20,13 +19,13 @@ function currentSlug() {
 
 function setHomeRoute() {
   history.pushState('', document.title, `${window.location.pathname}${window.location.search}`);
-  render({ animate: true, scrollTop: true });
+  render({ scrollTop: true });
 }
 
 function openPokemon(slug) {
   const nextHash = `#pokemon/${encodeURIComponent(slug)}`;
   if (window.location.hash === nextHash) {
-    render({ animate: true, scrollTop: true });
+    render({ scrollTop: true });
     return;
   }
 
@@ -57,7 +56,7 @@ function restoreSearchFocus(snapshot) {
 }
 
 function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: prefersReducedMotion.matches ? 'auto' : 'smooth' });
+  window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
 function handleImageErrors() {
@@ -75,7 +74,7 @@ function handleImageErrors() {
   });
 }
 
-function wireEvents() {
+function wireDynamicEvents() {
   const search = root.querySelector('#pokemon-search');
   if (search) {
     search.addEventListener('input', (event) => {
@@ -83,54 +82,61 @@ function wireEvents() {
       render();
     });
   }
-
-  root.addEventListener('click', (event) => {
-    const card = event.target.closest('[data-slug]');
-    if (card) {
-      openPokemon(card.dataset.slug);
-      return;
-    }
-
-    const category = event.target.closest('[data-filter-category]');
-    if (category) {
-      state.filters.category = category.dataset.filterCategory;
-      render({ animate: true });
-      return;
-    }
-
-    const form = event.target.closest('[data-filter-form]');
-    if (form) {
-      state.filters.form = form.dataset.filterForm;
-      render({ animate: true });
-      return;
-    }
-
-    const action = event.target.closest('[data-action]')?.dataset.action;
-    if (action === 'home') {
-      setHomeRoute();
-      return;
-    }
-
-    if (action === 'top') {
-      window.scrollTo({ top: 0, behavior: prefersReducedMotion.matches ? 'auto' : 'smooth' });
-      return;
-    }
-
-    if (action === 'random') {
-      randomPokemon();
-      return;
-    }
-
-    if (action === 'clear-search') {
-      state.filters.query = '';
-      state.filters.category = 'All';
-      state.filters.form = 'All';
-      render({ animate: true });
-    }
-  });
 }
 
-function render({ animate = false, scrollTop = false } = {}) {
+function handleRootClick(event) {
+  const card = event.target.closest('[data-slug]');
+  if (card) {
+    openPokemon(card.dataset.slug);
+    return;
+  }
+
+  const category = event.target.closest('[data-filter-category]');
+  if (category) {
+    state.filters.category = category.dataset.filterCategory;
+    render();
+    return;
+  }
+
+  const form = event.target.closest('[data-filter-form]');
+  if (form) {
+    state.filters.form = form.dataset.filterForm;
+    render();
+    return;
+  }
+
+  const action = event.target.closest('[data-action]')?.dataset.action;
+  if (action === 'back') {
+    if (currentSlug()) {
+      setHomeRoute();
+    }
+    return;
+  }
+
+  if (action === 'home') {
+    setHomeRoute();
+    return;
+  }
+
+  if (action === 'top') {
+    scrollToTop();
+    return;
+  }
+
+  if (action === 'random') {
+    randomPokemon();
+    return;
+  }
+
+  if (action === 'clear-search') {
+    state.filters.query = '';
+    state.filters.category = 'All';
+    state.filters.form = 'All';
+    render();
+  }
+}
+
+function render({ scrollTop = false } = {}) {
   const active = document.activeElement;
   const focusSnapshot =
     active?.id === 'pokemon-search'
@@ -151,7 +157,7 @@ function render({ animate = false, scrollTop = false } = {}) {
 
   const update = () => {
     root.innerHTML = html;
-    wireEvents();
+    wireDynamicEvents();
     handleImageErrors();
     window.lucide?.createIcons?.();
     restoreSearchFocus(focusSnapshot);
@@ -160,14 +166,11 @@ function render({ animate = false, scrollTop = false } = {}) {
     }
   };
 
-  if (animate && document.startViewTransition && !prefersReducedMotion.matches) {
-    document.startViewTransition(update);
-  } else {
-    update();
-  }
+  update();
 }
 
-window.addEventListener('hashchange', () => render({ animate: true, scrollTop: true }));
-window.addEventListener('popstate', () => render({ animate: true, scrollTop: true }));
+root.addEventListener('click', handleRootClick);
+window.addEventListener('hashchange', () => render({ scrollTop: true }));
+window.addEventListener('popstate', () => render({ scrollTop: true }));
 
 render();
