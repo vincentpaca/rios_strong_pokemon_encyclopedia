@@ -747,7 +747,7 @@ main {
   position: absolute;
   top: 10px;
   left: 10px;
-  z-index: 2;
+  z-index: 5;
   padding: 5px 8px;
   border-radius: 999px;
   color: #18040a;
@@ -760,13 +760,65 @@ main {
   background: var(--pink-soft);
 }
 
+.shiny-sweep,
+.shiny-sparkles {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.shiny-sweep {
+  background: linear-gradient(
+    115deg,
+    transparent 0 36%,
+    rgba(255, 255, 255, 0.08) 43%,
+    rgba(255, 255, 255, 0.72) 49%,
+    rgba(255, 101, 200, 0.26) 55%,
+    transparent 64% 100%
+  );
+  opacity: 0;
+  transform: translateX(-130%);
+}
+
+.shiny-sparkles span {
+  position: absolute;
+  display: block;
+  width: 7px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 10px rgba(255, 255, 255, 0.9),
+    0 0 18px rgba(255, 101, 200, 0.58);
+  opacity: 0;
+}
+
+.shiny-sparkles span:nth-child(1) {
+  top: 29%;
+  left: 28%;
+}
+
+.shiny-sparkles span:nth-child(2) {
+  top: 38%;
+  right: 24%;
+  width: 5px;
+}
+
+.shiny-sparkles span:nth-child(3) {
+  right: 36%;
+  bottom: 23%;
+  width: 6px;
+}
+
 .detail-art {
   position: relative;
-  z-index: 1;
+  z-index: 3;
   width: 100%;
   max-height: 218px;
   object-fit: contain;
   filter: drop-shadow(0 22px 16px rgba(0, 0, 0, 0.44));
+  will-change: transform;
 }
 
 .fact-strip {
@@ -1074,6 +1126,36 @@ main {
     animation: motion-fade-up var(--motion-medium) var(--motion-ease) both;
   }
 
+  .pokemon-idle-art {
+    animation: pokemon-idle-float 3.8s ease-in-out infinite;
+  }
+
+  .shiny-panel .pokemon-idle-art {
+    animation-delay: 280ms;
+  }
+
+  .shiny-effect-panel {
+    box-shadow:
+      var(--shadow),
+      inset 0 0 34px rgba(255, 101, 200, 0.12);
+  }
+
+  .shiny-sweep {
+    animation: shiny-sweep 3.4s ease-in-out infinite;
+  }
+
+  .shiny-sparkles span {
+    animation: shiny-sparkle 2.6s ease-in-out infinite;
+  }
+
+  .shiny-sparkles span:nth-child(2) {
+    animation-delay: 540ms;
+  }
+
+  .shiny-sparkles span:nth-child(3) {
+    animation-delay: 1080ms;
+  }
+
   .motion-delay-1 {
     animation-delay: 35ms;
   }
@@ -1146,6 +1228,52 @@ main {
     to {
       opacity: 1;
       transform: translateY(0);
+    }
+  }
+
+  @keyframes pokemon-idle-float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-4px);
+    }
+  }
+
+  @keyframes shiny-sweep {
+    0%,
+    42% {
+      opacity: 0;
+      transform: translateX(-130%);
+    }
+    52% {
+      opacity: 0.86;
+    }
+    66% {
+      opacity: 0;
+      transform: translateX(130%);
+    }
+    100% {
+      opacity: 0;
+      transform: translateX(130%);
+    }
+  }
+
+  @keyframes shiny-sparkle {
+    0%,
+    30%,
+    100% {
+      opacity: 0;
+      transform: translateY(0);
+    }
+    42% {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+    54% {
+      opacity: 0;
+      transform: translateY(-7px);
     }
   }
 }

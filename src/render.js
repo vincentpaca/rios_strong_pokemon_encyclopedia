@@ -258,13 +258,19 @@ export function renderDetailView(entry, related = []) {
           <div class="detail-types">${types}</div>
         </div>
         <div class="detail-art-grid motion-enter motion-delay-2">
-          <figure class="art-panel normal-panel">
+          <figure class="art-panel normal-panel pokemon-idle-panel">
             <figcaption>Normal</figcaption>
-            ${renderImage({ src: entry.artwork, alt: `${entry.name} normal`, className: 'detail-art', eager: true })}
+            ${renderImage({ src: entry.artwork, alt: `${entry.name} normal`, className: 'detail-art detail-art-normal pokemon-idle-art', eager: true })}
           </figure>
-          <figure class="art-panel shiny-panel">
+          <figure class="art-panel shiny-panel pokemon-idle-panel shiny-effect-panel">
             <figcaption>Shiny</figcaption>
-            ${renderImage({ src: entry.shinyArtwork, alt: `${entry.name} shiny`, className: 'detail-art' })}
+            <span class="shiny-sweep" aria-hidden="true"></span>
+            <span class="shiny-sparkles" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            ${renderImage({ src: entry.shinyArtwork, alt: `${entry.name} shiny`, className: 'detail-art detail-art-shiny pokemon-idle-art' })}
           </figure>
         </div>
       </div>

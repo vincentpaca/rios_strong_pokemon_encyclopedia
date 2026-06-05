@@ -105,6 +105,17 @@ test('renders a detail page with normal, shiny, facts, and related forms', () =>
   assert.match(html, /Mega Mewtwo X/);
 });
 
+test('renders animated detail art with shiny shimmer hooks', () => {
+  const html = renderDetailView(entries[0], [entries[1]]);
+
+  assert.match(html, /class="art-panel normal-panel pokemon-idle-panel"/);
+  assert.match(html, /class="art-panel shiny-panel pokemon-idle-panel shiny-effect-panel"/);
+  assert.match(html, /class="detail-art detail-art-normal pokemon-idle-art"/);
+  assert.match(html, /class="detail-art detail-art-shiny pokemon-idle-art"/);
+  assert.match(html, /class="shiny-sweep" aria-hidden="true"/);
+  assert.match(html, /class="shiny-sparkles" aria-hidden="true"/);
+});
+
 test('renders a stable four-action mobile command bar', () => {
   const html = renderApp({
     entries,
